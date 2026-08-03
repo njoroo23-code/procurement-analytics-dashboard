@@ -176,12 +176,15 @@ Interactive dashboards enable executives to monitor procurement performance acro
 
 # Technology Stack
 
-- Microsoft Power BI
-- DAX
-- Power Query
-- Python
-- Pandas
-- Excel
+| Technology | Purpose |
+|------------|---------|
+| Power BI Desktop | Dashboard Development |
+| DAX | KPI Calculations |
+| Power Query | Data Transformation |
+| Python | Synthetic Data Generation |
+| Pandas | Data Processing |
+| Excel | Source Data |
+| GitHub | Version Control |
 
 ---
 
@@ -197,18 +200,21 @@ The project uses a star schema with the following datasets:
 
 ---
 
-# Key KPIs
+# KPIs Included
 
-- Total Spend
-- Total Budget
-- Total Savings
-- Savings Rate
+- Total Procurement Spend
 - Budget Utilization
+- Budget Remaining
 - Purchase Orders
-- Suppliers
+- Supplier Count
+- Average Purchase Order Value
 - Average Lead Time
-- On-Time Delivery %
-- Approved Purchase Orders
+- On-Time Delivery Rate
+- Savings Rate
+- Approved Orders
+- Pending Orders
+- Delivered Orders
+- Cancelled Orders
 
 ---
 
@@ -226,26 +232,46 @@ screenshots/
 
 # Skills Demonstrated
 
-- Data Modeling
-- ETL
-- DAX
-- Power BI Dashboard Design
-- Executive Reporting
-- Procurement Analytics
 - Business Intelligence
+- Procurement Analytics
 - Data Visualization
+- Dashboard Design
+- Executive Reporting
+- Data Modeling
+- Star Schema Design
+- DAX
+- Power Query
 - Python Automation
+- KPI Development
+- ETL
+- Git & GitHub
 
 ---
 
+# How to Run
+
+1. Clone the repository.
+
+2. Open the Power BI dashboard located in:
+
+```
+dashboard/Procurement Dashboard.pbix
+```
+
+3. Refresh the data if necessary.
+
+4. Explore the dashboards using the interactive slicers.
+   
 # Future Improvements
 
-- SQL Server backend
-- Power BI Service deployment
-- Row-Level Security
-- Incremental Refresh
-- Automated Data Pipeline
-- Forecasting Models
+- SQL database integration
+- Azure deployment
+- Real-time procurement monitoring
+- Power BI Service publishing
+- Incremental refresh
+- Row-level security
+- Supplier risk scoring
+- AI-powered procurement forecasting
 
 ---
 
