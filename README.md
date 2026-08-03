@@ -29,6 +29,41 @@ This dashboard provides a centralized analytics solution to answer these questio
 
 **#Dashboard Pages**
 
+# Business Problem
+
+Large organizations generate thousands of purchase orders every year across multiple entities, suppliers and departments.
+
+Procurement teams often struggle to answer questions such as:
+
+- Where is most procurement spending occurring?
+- Which suppliers deliver the most value?
+- Are purchase orders being approved on time?
+- Which departments exceed their budgets?
+- Which suppliers consistently delay deliveries?
+- How much money is being saved through procurement negotiations?
+
+This project demonstrates how Power BI can transform raw procurement data into an executive decision-making platform.
+
+# Solution
+
+This solution was built using Python, Power BI and DAX.
+
+Python generates realistic procurement data.
+
+Power BI models the data using a star schema.
+
+DAX calculates KPIs and business metrics.
+
+Interactive dashboards enable executives to monitor procurement performance across multiple entities, departments, suppliers and purchase categories.
+
+# Dashboard Pages
+
+1. Executive Overview
+2. Supplier Performance
+3. Purchase Order Analysis
+4. Savings & Cost Optimization
+5. Delivery & Operational Performance
+   
 # Dashboard Preview
 
 ## Executive Overview
@@ -112,6 +147,32 @@ This dashboard provides a centralized analytics solution to answer these questio
 - Operational KPIs
 
 ---
+
+# Features
+
+✔ Executive KPI Dashboard
+
+✔ Interactive slicers
+
+✔ Drill-through pages
+
+✔ Supplier performance analysis
+
+✔ Procurement trend analysis
+
+✔ Budget tracking
+
+✔ Cost savings monitoring
+
+✔ Purchase order lifecycle analysis
+
+✔ Delivery performance tracking
+
+✔ DAX measures
+
+✔ Python generated dataset
+
+✔ Star schema data model
 
 # Technology Stack
 
