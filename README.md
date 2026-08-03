@@ -27,7 +27,35 @@ This dashboard provides a centralized analytics solution to answer these questio
 
 ---
 
-# Dashboard Pages
+# Dashboard Preview
+
+## Executive Overview
+
+![Executive Overview](screenshots/Executive%20Overview.png)
+
+---
+
+## Supplier Performance
+
+![Supplier Performance](screenshots/Supplier%20Performance.png)
+
+---
+
+## Purchase Order Analysis
+
+![Purchase Order Analysis](screenshots/Purchase%20Order%20Analysis.png)
+
+---
+
+## Savings & Cost Optimization
+
+![Savings & Cost Optimization](screenshots/Savings%20%26%20Cost%20Optimization.png)
+
+---
+
+## Delivery & Operational Performance
+
+![Delivery & Operational Performance](screenshots/Delivery%20%26%20Operational%20Performance.png)
 
 ## 1. Executive Procurement Overview
 
